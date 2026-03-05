@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NIYAM AI Governance Dashboard</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="sidebar">
+        <h1 class="logo">NIYAM AI GOVERNANCE</h1>
+        
+        <div class="governance-stat">
+            <p class="stat-label">Security Model</p>
+            <p class="stat-value">5-Phase Architecture (v2)</p>
+        </div>
+
+        <div class="governance-stat">
+            <p class="stat-label">Active Scanners</p>
+            <p class="stat-value">Rate Limiter, Normalizer, DLP, Semantic-SBERT</p>
+        </div>
+
+        <div class="governance-stat">
+            <p class="stat-label">Explainability Mode</p>
+            <p class="stat-value">Direct JSON Feedback</p>
+        </div>
+
+        <div id="stats-panel">
+            <!-- Dynamic stats like Block Count would go here -->
+        </div>
+
+        <div style="margin-top: auto; padding-top: 20px;">
+            <p class="stat-label" style="text-align: center;">Production-Ready Security</p>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <div id="advisory-bubble" class="advisory-bubble">
+            <!-- Advisory content will appear here -->
+        </div>
+        <div class="chat-history" id="chat-history">
+            <!-- Messages will appear here -->
+            <div class="system-message message">
+                Welcome to the <strong>NIYAM Security Gateway</strong>. Test various prompt injection, PII, and obfuscation attacks to observe the 5-Phase security pipeline and its explainability payloads.
+            </div>
+        </div>
+
+        <div class="input-container">
+            <div class="input-wrapper">
+                <input type="text" id="user-input" placeholder="Type a message or an attack payload...">
+                <button id="send-btn">Send</button>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>

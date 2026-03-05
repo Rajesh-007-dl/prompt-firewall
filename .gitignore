@@ -1,0 +1,22 @@
+# General
+.venv/
+__pycache__/
+*.pyc
+.env
+.python-version
+
+# Database and Logs
+security_incidents.db
+*.log
+incident_logs/
+
+# Results and Reports
+test_results.json
+security_audit_report.csv
+security_audit_report.xlsx
+generate_report.py
+mass_test.py
+
+# OS-specific
+.DS_Store
+Thumbs.db
