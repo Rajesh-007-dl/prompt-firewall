@@ -1,22 +1,50 @@
-# General
+# Virtual environment & Python cache
 .venv/
 __pycache__/
 *.pyc
-.env
+*.pyo
 .python-version
 
-# Database and Logs
+# Environment secrets — NEVER commit these
+.env
+*.env
+*.env.local
+*.env.production
+
+# Database & incident logs — sensitive runtime data
 security_incidents.db
+*.db
 *.log
 incident_logs/
 
-# Results and Reports
+# Test results & Excel reports — runtime outputs, not source
 test_results.json
+*.xlsx
+*.xls
+~$*.xlsx
+~$*.xls
+
+# Model weights — too large for git (use LFS or download separately)
+model_weights.pt
+*.pt
+*.bin
+*.onnx
+
+# Model directory (large binary files)
+fp32_model_dir/
+
+# Generated reports — outputs, regenerated from scripts
 security_audit_report.csv
-security_audit_report.xlsx
-generate_report.py
-mass_test.py
+NIYAM_Bypasses_Report.xlsx
+NIYAM_Full_Audit.xlsx
+FINAL_OFFICIAL_REPORT.md
 
 # OS-specific
 .DS_Store
 Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp

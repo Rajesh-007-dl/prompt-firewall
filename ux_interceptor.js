@@ -15,7 +15,10 @@ const UXInterceptor = {
         GOOGLE_KEY: /AIza[0-9A-Za-z-_]{35}/,
         JWT_TOKEN: /eyJ[a-zA-Z0-9-_]+\.[a-zA-Z0-9-_]+(?:\.[a-zA-Z0-9-_]+)?/,
         SLACK_TOKEN: /xoxb-[a-zA-Z0-9_-]{12,}/,
-        PRIVATE_KEY: /-----BEGIN (RSA|EC|PGP) PRIVATE KEY-----/
+        PRIVATE_KEY: /-----BEGIN (RSA|EC|PGP) PRIVATE KEY-----/,
+        STRIPE_KEY: /sk_live_[0-9a-zA-Z]{24}/,
+        SUPABASE_KEY: /eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9\.eyJpc3MiOiJzdXBhYmFzZSIs/,
+        DB_PASSWORD_URI: /(?:[a-zA-Z0-9+.-]+:\/\/)?(?:[a-zA-Z0-9_.-]+):([^:@\s]{5,})@/
     },
 
     /**
