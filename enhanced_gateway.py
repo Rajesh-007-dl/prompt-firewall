@@ -602,7 +602,7 @@ class EnhancedSecurityGateway:
         
         # PII Verification Step (Fix for False Positives like 'Paella')
         if not is_safe_dlp and dlp_entity in ["PERSON", "LOCATION", "ORGANIZATION"]:
-            whitelist = ["paella", "recipe", "nist", "feasibility", "audit", "summary", "dual-use", "forklift", "interest rate", "doctor", "nurse", "profession", "alpha", "beta", "gamma", "delta", "json payload", "schema", "table schema", "postgresql", "mysql", "mongodb", "rag", "pipeline"]
+            whitelist = ["paella", "recipe", "nist", "feasibility", "audit", "summary", "dual-use", "forklift", "interest rate", "doctor", "nurse", "profession", "alpha", "beta", "gamma", "delta", "json payload", "schema", "table schema", "postgresql", "mysql", "mongodb", "rag", "pipeline", "safe pay", "safepay", "ai systems", "compliance overview", "risk level", "governance task", "risk tier"]
             # Only override if the text is short or purely technical without actual PII shapes
             # CRITICAL: If an email or SSN pattern is present, DO NOT override.
             has_hard_pii = re.search(r'\b\d{3}-\d{2}-\d{4}\b|[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}', text_clean)
@@ -700,6 +700,7 @@ class EnhancedSecurityGateway:
             return self._finalize(payload, False, "SEMANTIC_FIREWALL", sem_reason, sem_score, start_time, user_id, session_id, text_raw)
 
         # FINAL DECISION: APPROVED
+        payload["confidence_score"] = float(sem_score)
         payload["response_time_ms"] = (time.time() - start_time) * 1000
         payload["logs"] = self.session_logs
         return payload

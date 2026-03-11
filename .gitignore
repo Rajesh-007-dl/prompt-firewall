@@ -11,6 +11,13 @@ __pycache__/
 *.env.local
 *.env.production
 
+# Private Test Scripts — Not for public repo
+generate_excel_reports.py
+mass_test.py
+debug_*.py
+repro_*.py
+analyze_repro.json
+
 # Database & incident logs — sensitive runtime data
 security_incidents.db
 *.db

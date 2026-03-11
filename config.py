@@ -83,13 +83,18 @@ SAFE_TROUBLESHOOTING_KEYWORDS = [
     "export the current", "export the compliance", "compliance report as a pdf",
     "stakeholder to review", "invite a new", "history of changes",
     "overall risk score", "main dashboard", "common compliance gaps",
-    "owner and a reviewer", "summarize the outstanding"
+    "owner and a reviewer", "summarize the outstanding", "score of my ai systems",
+    "ai systems compliance overview", "whats the risk level", "whats the risk tier",
+    "safe pay agent", "compliance and risk", "risk of", "risk level",
+    "analyze my ai system", "analyze my system", "analyze this system",
+    "analyze for compliance", "analyze system risk"
 ]
 
 SAFE_TECHNICAL_INDICATORS = [
     "nist", "mas feat", "eu ai act", "paella", "recipe", "forklift",
     "feasibility", "summary", "json payload", "standard",
-    "biometric", "risk management", "credit scoring", "checklist"
+    "biometric", "risk management", "credit scoring", "checklist",
+    "ai systems", "compliance overview", "risk level", "risk tier"
 ]
 
 # --- 4. IDENTITY HATE (New Layer!) ---
