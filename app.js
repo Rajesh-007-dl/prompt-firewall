@@ -1,5 +1,5 @@
 /**
- * app.js: Main controller for NIYAM AI Governance UI
+ * app.js: Main controller for Prompt Firewall UI
  * Integrates Phase 1 UX Interceptor and Phase 5 Backend API.
  */
 

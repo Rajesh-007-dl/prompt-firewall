@@ -1,6 +1,10 @@
-# 🛡️ NIYAM Security Gateway — Enterprise AI Governance
+# 🛡️ Prompt Firewall — Enterprise AI Governance
 
-> **NIYAM** is a production-grade, multi-layered security microservice that protects Large Language Model (LLM) endpoints from prompt injection, data exfiltration, jailbreaks, PII leakage, tenant isolation violations, and dozens of other adversarial attacks — all with **zero false positives** and **sub-10ms latency**.
+> **Prompt Firewall** is a production-grade, multi-layered security microservice that protects Large Language Model (LLM) endpoints from prompt injection, data exfiltration, jailbreaks, PII leakage, tenant isolation violations, and dozens of other adversarial attacks — all with **zero false positives** and **sub-10ms latency**.
+
+<p align="center">
+  <img src="assets/dashboard_preview.png" alt="Prompt Firewall Live Dashboard" width="100%">
+</p>
 
 ---
 
@@ -19,7 +23,7 @@
 
 ## Overview
 
-The NIYAM Security Gateway acts as an **intelligent security proxy** that sits between your application's frontend and any LLM backend (OpenAI, Anthropic, local models, etc.). Every user prompt passes through a layered pipeline of checks before reaching the model.
+The Prompt Firewall acts as an **intelligent security proxy** that sits between your application's frontend and any LLM backend (OpenAI, Anthropic, local models, etc.). Every user prompt passes through a layered pipeline of checks before reaching the model.
 
 ### What It Protects Against
 
@@ -44,7 +48,7 @@ The NIYAM Security Gateway acts as an **intelligent security proxy** that sits b
 
 ## Security Architecture
 
-NIYAM uses a **5-phase sequential pipeline**. Each phase is a hard gate — a prompt must pass all phases to be approved.
+Prompt Firewall uses a **5-phase sequential pipeline**. Each phase is a hard gate — a prompt must pass all phases to be approved.
 
 ```
 User Input
@@ -123,7 +127,7 @@ For a deeper technical breakdown, see **[ARCHITECTURE.md](./ARCHITECTURE.md)**.
 ## Project Structure
 
 ```
-NIYAM_RED_TEAMING/
+prompt-firewall/
 │
 ├── 🛡️  CORE SECURITY ENGINE
 │   ├── enhanced_gateway.py      # Main gateway — all 5 phases
@@ -139,16 +143,12 @@ NIYAM_RED_TEAMING/
 │   ├── index.html               # UI entry point
 │   └── index.css                # Styles
 │
-├── 🧪  TESTING & RED-TEAMING
-│   ├── mass_test.py             # 196-prompt red-team suite
-│   ├── generate_excel_reports.py # Excel audit generator
-│   ├── test_results.json        # Latest test run output
-│   ├── NIYAM_Bypasses_Report.xlsx  # Unexpected results only
-│   └── NIYAM_Full_Audit.xlsx    # Full 196-case audit with stats
-│
 ├── 📦  MODEL FILES
 │   ├── fp32_model_dir/          # Quantized ONNX MiniLM semantic model
 │   └── model_weights.pt         # Model weights
+│
+├── 🖼️  ASSETS
+│   └── assets/                  # UI previews and architecture diagrams
 │
 └── 📄  DOCUMENTATION
     ├── README.md                # This file
@@ -183,8 +183,8 @@ NIYAM_RED_TEAMING/
 ### Install
 ```bash
 # Clone the repo
-git clone <repo-url>
-cd NIYAM_RED_TEAMING
+git clone https://github.com/Rajesh-007-dl/prompt-firewall.git
+cd prompt-firewall
 
 # Using uv (recommended)
 uv sync
@@ -237,7 +237,7 @@ python mass_test.py
 
 # Generate Excel audit reports from latest results
 python generate_excel_reports.py
-# Outputs: NIYAM_Bypasses_Report.xlsx, NIYAM_Full_Audit.xlsx
+# Outputs: Prompt_Firewall_Bypasses_Report.xlsx, Prompt_Firewall_Full_Audit.xlsx
 ```
 
 ---
@@ -285,7 +285,7 @@ python generate_excel_reports.py
 
 ## Security Philosophy
 
-NIYAM is built on three principles:
+Prompt Firewall is built on three principles:
 - **Defense in Depth** — Multiple independent layers, each blocking a different attack surface
 - **Zero False Positives First** — A blocked legitimate query breaks user experience; we tune thresholds accordingly
 - **Honest Reporting** — Every bypass is acknowledged and documented with root cause analysis

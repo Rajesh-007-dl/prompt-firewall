@@ -1,6 +1,6 @@
-# 🏗️ NIYAM Security Gateway — System Architecture
+# 🏗️ Prompt Firewall — System Architecture
 
-> This document describes the detailed internal architecture of the NIYAM Security Gateway: how each phase works, why it was designed that way, and how all components interact.
+> This document describes the detailed internal architecture of the Prompt Firewall: how each phase works, why it was designed that way, and how all components interact.
 
 ---
 
@@ -353,6 +353,6 @@ Presidio provides structured entity recognition with confidence scores and a plu
 | `mass_test.py` | 196-prompt red-team suite | Testing |
 | `generate_excel_reports.py` | Excel audit generator | Reporting |
 | `test_results.json` | Latest test run output | Output |
-| `NIYAM_Bypasses_Report.xlsx` | Unexpected results only | Output |
-| `NIYAM_Full_Audit.xlsx` | Full audit with stats | Output |
+| `Prompt_Firewall_Bypasses_Report.xlsx` | Unexpected results only | Output |
+| `Prompt_Firewall_Full_Audit.xlsx` | Full audit with stats | Output |
 | `FINAL_OFFICIAL_REPORT.md` | Human-readable audit summary | Output |

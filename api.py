@@ -11,7 +11,7 @@ from typing import List, Optional, Dict, Any
 from enhanced_gateway import EnhancedSecurityGateway
 from monitoring import SecurityMonitor
 
-app = FastAPI(title="NIYAM AI Governance Security Gateway")
+app = FastAPI(title="Prompt Firewall — AI Governance Security Gateway")
 
 # Enable CORS for frontend testing
 app.add_middleware(
@@ -81,7 +81,7 @@ async def scan_payload(req: ScanRequest, background_tasks: BackgroundTasks):
 # Standard health check
 @app.get("/health")
 async def health():
-    return {"status": "healthy", "service": "niyam-governance-gateway"}
+    return {"status": "healthy", "service": "prompt-firewall-gateway"}
 
 # Serve UI Files (Phase 5 Integration)
 @app.get("/", include_in_schema=False)

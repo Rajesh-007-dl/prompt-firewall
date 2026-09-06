@@ -1,6 +1,6 @@
 # enhanced_gateway.py
 """
-NIYAM Security Gateway: 5-Phase AI Governance Architecture
+Prompt Firewall: 5-Phase AI Governance Architecture
 """
 
 import re
